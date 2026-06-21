@@ -17,7 +17,7 @@ Descubrimiento **completo** de dispositivos en tu red local. Detecta celulares, 
 ## Instalación
 
 ```bash
-git clone https://github.com/tuusuario/netdiscover.git
+git clone https://github.com/walterjaldin/netdiscover.git
 cd netdiscover
 chmod +x netdiscover.py
 ```
